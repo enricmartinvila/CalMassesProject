@@ -13,17 +13,17 @@ export const landingsEn: LandingsBundle = {
     routeKey: "landingBages",
     status: "published",
     seo: {
-      title: "Rural accommodation in the Bages, among vineyards | Cal Masses",
+      title: "Rural stay for two among vineyards, Bages | Cal Masses",
       description:
-        `${R}. An entire rural place for two on a farm with vineyard and woodland in Sant Salvador de Guardiola, 20 min from Manresa and close to Montserrat.`,
-      h1: "Rural accommodation in the Bages, between countryside and vineyards",
+        `${R}. A rural stay for two on a vineyard farm in the Bages, 20 min from Manresa and close to Montserrat.`,
+      h1: "Rural accommodation for two in the Bages, among vineyards",
     },
     breadcrumb: [
       { label: "Home", route: "home" },
       { label: "Rural accommodation in the Bages" },
     ],
     hero: {
-      h1: "Rural accommodation in the Bages, between countryside and vineyards",
+      h1: "Rural accommodation for two in the Bages, among vineyards",
       intro: [
         "Cal Masses is a rural place for two in Sant Salvador de Guardiola, in the heart of the Bages, Catalonia. It is part of a farm with its own vineyard, woodland and fields.",
         "Manresa is about 20 minutes away and Montserrat a little further. You can spend the day exploring the area and come back in the evening to a quiet place with a hot tub, a private patio and a kitchen to cook dinner.",
@@ -46,6 +46,7 @@ export const landingsEn: LandingsBundle = {
         paragraphs: [
           "It is a small place for two guests, rented as a whole: you don't share the kitchen, bathroom or patio with anyone. It has a bedroom, an equipped kitchen, a bathroom with a hot tub, air conditioning and heating.",
           "The farm also has an outdoor saltwater pool, shared and open in summer, bikes and free parking. Check-in is self check-in from 16:00.",
+          "Coming as a couple? See the [romantic getaway with a hot tub](landingParaDos) or the [rural stay with a pool in the Bages](landingPiscina).",
         ],
         showFeatureGrid: true,
       },
@@ -100,7 +101,7 @@ export const landingsEn: LandingsBundle = {
     seo: {
       title: "Rural accommodation 20 min from Manresa | Cal Masses",
       description:
-        `Rural accommodation for two 11 km from Manresa, on a vineyard farm. Hot tub, private patio, summer pool and free parking. ${R}.`,
+        `Rural stay for two 11 km from Manresa, on a vineyard farm. Hot tub, private patio, summer pool and free parking. ${R}.`,
       h1: "Rural accommodation near Manresa",
     },
     breadcrumb: [
@@ -139,6 +140,7 @@ export const landingsEn: LandingsBundle = {
         paragraphs: [
           "Cal Masses is rented as a whole and designed for two guests: a bedroom, an equipped kitchen, a bathroom with a hot tub and a private patio. It has air conditioning and heating, and in summer there is a shared outdoor saltwater pool.",
           "Self check-in is from 16:00, so you can stop in Manresa for groceries and arrive whenever suits you.",
+          "You can also see our [rural accommodation for two in the Bages](landingBages) and [wine tourism in Pla de Bages](landingEnoturismo).",
         ],
         showFeatureGrid: true,
       },
@@ -193,7 +195,7 @@ export const landingsEn: LandingsBundle = {
     seo: {
       title: "Where to stay near Montserrat: 25 min away | Cal Masses",
       description:
-        `Stay 25 min from Montserrat on a vineyard farm in the Bages. Accommodation for two with a hot tub, private patio, summer pool and parking. ${R}.`,
+        `Stay 25 min from Montserrat on a vineyard farm. A place for two with a hot tub, private patio and summer pool. ${R}.`,
       h1: "Accommodation near Montserrat for a quiet getaway",
     },
     breadcrumb: [
@@ -259,6 +261,7 @@ export const landingsEn: LandingsBundle = {
         paragraphs: [
           "Cal Masses is rented as a whole for two guests: a bedroom, an equipped kitchen, a bathroom with a hot tub and a private patio, with air conditioning and heating.",
           "In summer the farm has a shared outdoor saltwater pool. Parking is free.",
+          "Coming as a couple? See the [getaway for two with a hot tub](landingParaDos) and the [romantic getaway from Barcelona](landingBarcelona).",
         ],
         showFeatureGrid: true,
       },
@@ -290,7 +293,7 @@ export const landingsEn: LandingsBundle = {
     seo: {
       title: "Romantic getaway with hot tub in the Bages | Cal Masses",
       description:
-        `A place just for two, with a hot tub and private patio, among vineyards and woodland in the Bages. A couple's getaway 1 h from Barcelona. ${R}.`,
+        `A place just for two, with a hot tub and private patio, among vineyards in the Bages, 1 h from Barcelona. ${R}.`,
       h1: "A getaway for two with a hot tub in the Bages",
     },
     breadcrumb: [
@@ -323,6 +326,7 @@ export const landingsEn: LandingsBundle = {
         paragraphs: [
           "The hot tub is in the bathroom and is for you alone. Being indoors, it works all year: in winter after a day at Montserrat, or late in the evening in summer.",
           "In summer the farm also has an outdoor saltwater pool. It is shared and has no fixed hours.",
+          "More in [rural accommodation with hot tub and pool](landingPiscina) and in the [getaway from Barcelona](landingBarcelona).",
         ],
         image: siteConfig.images.jacuzzi,
       },
@@ -393,10 +397,10 @@ export const landingsEn: LandingsBundle = {
     routeKey: "landingPiscina",
     status: "published",
     seo: {
-      title: "Rural accommodation with pool in the Bages | Cal Masses",
+      title: "Rural stay with hot tub and pool, Bages | Cal Masses",
       description:
-        `Outdoor saltwater pool (shared, summer) on a vineyard farm in the Bages. Accommodation for two with a hot tub and private patio. ${R}.`,
-      h1: "Rural accommodation with pool in the Bages",
+        `A place for two with a hot tub and a saltwater pool (shared, summer) on a vineyard farm in the Bages. ${R}.`,
+      h1: "Rural accommodation with hot tub and pool in the Bages",
     },
     breadcrumb: [
       { label: "Home", route: "home" },
@@ -404,7 +408,7 @@ export const landingsEn: LandingsBundle = {
       { label: "With pool" },
     ],
     hero: {
-      h1: "Rural accommodation with pool in the Bages",
+      h1: "Rural accommodation with hot tub and pool in the Bages",
       intro: [
         "Cal Masses is a rural place for two in Sant Salvador de Guardiola, on a farm with vineyard and woodland. In summer the farm has an outdoor saltwater pool.",
         "It's a good way to handle inland Catalonia's summer heat: an outing in the morning and the afternoon in the water, without getting in the car.",
@@ -432,6 +436,7 @@ export const landingsEn: LandingsBundle = {
         paragraphs: [
           "The pool only opens in summer. The rest of the year, the accommodation has an indoor hot tub in the bathroom, for guests only, which works in any season.",
           "If you're after water in winter or spring, the hot tub is what you'll have. Further down there's a month-by-month comparison of the two.",
+          "For couples, see the [romantic getaway with a hot tub](landingParaDos) and our [rural stay among vineyards in the Bages](landingBages).",
         ],
         image: siteConfig.images.vineyard,
       },
@@ -466,17 +471,17 @@ export const landingsEn: LandingsBundle = {
     routeKey: "landingBarcelona",
     status: "published",
     seo: {
-      title: "Rural getaway 1 h from Barcelona, among vineyards | Cal Masses",
+      title: "Romantic rural getaway near Barcelona | Cal Masses",
       description:
-        `1 h 10 min from Barcelona: rural accommodation for two with a hot tub on a vineyard farm in the Bages, near Montserrat. ${R}.`,
-      h1: "A rural getaway near Barcelona",
+        `Romantic getaway 1 h 10 min from Barcelona: a rural stay for two with a hot tub on a vineyard farm. ${R}.`,
+      h1: "A romantic rural getaway near Barcelona, with a hot tub",
     },
     breadcrumb: [
       { label: "Home", route: "home" },
       { label: "Rural getaway near Barcelona" },
     ],
     hero: {
-      h1: "A rural getaway near Barcelona",
+      h1: "A romantic rural getaway near Barcelona, with a hot tub",
       intro: [
         "Cal Masses is about 65 km from Barcelona, around 1 h 10 min by car, in Sant Salvador de Guardiola, in the Bages.",
         "It is a rural place for two on a farm with vineyard and woodland, with a hot tub and a private patio. It's close to Montserrat and Manresa, so it works well for a weekend without spending half of it on the road.",
@@ -523,6 +528,7 @@ export const landingsEn: LandingsBundle = {
         paragraphs: [
           "Cal Masses is a small place rented as a whole: a bedroom, kitchen, bathroom with a hot tub and patio, with air conditioning and heating. In summer the farm has a shared outdoor saltwater pool.",
           "It isn't a rural house for groups. If there are more than two of you, it's not the right place.",
+          "See the [getaway for two with a hot tub](landingParaDos) or [where to stay near Montserrat](landingMontserrat).",
         ],
         showFeatureGrid: true,
       },
@@ -555,7 +561,7 @@ export const landingsEn: LandingsBundle = {
     seo: {
       title: "Wine tourism in Pla de Bages: sleep among vines | Cal Masses",
       description:
-        `DO Pla de Bages wineries, the picapoll grape and dry-stone wine vats, from a farm with its own vineyard and wine (SISU). Accommodation for two. ${R}.`,
+        `DO Pla de Bages wineries and stone wine vats, from a farm with its own vineyard and wine. A stay for two. ${R}.`,
       h1: "Wine tourism in the Pla de Bages from a farm with a vineyard",
     },
     breadcrumb: [
@@ -615,6 +621,7 @@ export const landingsEn: LandingsBundle = {
         h2: "After a day of wineries",
         paragraphs: [
           "When you get back, the accommodation is yours alone: an equipped kitchen for dinner in, a private patio and a bathroom with a hot tub. Being in the middle of the Pla de Bages, drives from the wineries are short.",
+          "Complete your stay with our [rural accommodation for two in the Bages](landingBages) or a trip to [Manresa from Cal Masses](landingManresa).",
         ],
       },
     ],

@@ -1,4 +1,5 @@
 import { siteConfig } from "../../config/siteConfig";
+import imageSizes from "../../config/imageSizes.json";
 import { useLang } from "../../hooks/useLang";
 
 type Props = {
@@ -58,6 +59,8 @@ export function SmartImage({
   srcSet,
 }: Props) {
   const { lang } = useLang();
+  // Intrinsic size, so the browser reserves the space before the file arrives.
+  const size = (imageSizes as Record<string, number[]>)[src];
   // Photos passed without alt reuse their gallery description.
   const altText = alt || siteConfig.gallery.find((g) => g.src === src)?.alt[lang] || "";
   const { webpSrcSet, avifSrcSet, avifSingle } = deriveFromOptimizedSrc(
@@ -70,8 +73,8 @@ export function SmartImage({
       src={src}
       alt={altText}
       className={className}
-      width={width}
-      height={height}
+      width={width ?? size?.[0]}
+      height={height ?? size?.[1]}
       sizes={sizes}
       srcSet={webpSrcSet}
       loading={priority ? "eager" : "lazy"}

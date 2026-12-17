@@ -34,7 +34,7 @@ export const contentEn: ContentBundle = {
     },
     cookie: {
       message:
-        "We use necessary cookies and, if you accept them, analytics and third-party map cookies.",
+        "We use necessary cookies and, if you accept them, third-party map cookies.",
       accept: "Accept",
       reject: "Reject",
       settings: "Cookies",
@@ -144,7 +144,7 @@ export const contentEn: ContentBundle = {
       title:
         "Rural stay for two with hot tub near Montserrat | Cal Masses",
       description:
-        `${R}. A self-contained place for two on a vineyard farm in the Bages, 25 min from Montserrat. Hot tub, pool and free parking.`,
+        `${R}. A place for two on a vineyard farm in the Bages, 25 min from Montserrat. Hot tub, pool and free parking.`,
       h1: "A getaway for two among vineyards and nature in the Bages",
     },
     hero: {
@@ -238,9 +238,9 @@ export const contentEn: ContentBundle = {
 
   alojamiento: {
     seo: {
-      title: "Accommodation for two: hot tub, kitchen and pool | Cal Masses",
+      title: "Stay for two: hot tub, kitchen and pool | Cal Masses",
       description:
-        "An entire place for two in Sant Salvador de Guardiola: bedroom, bathroom, kitchen, hot tub, air conditioning and a shared pool in summer. See photos and details.",
+        "An entire place for two in Sant Salvador de Guardiola: bedroom, kitchen, hot tub, air conditioning and a shared pool in summer. See the photos.",
       h1: "The accommodation",
     },
     hero: {

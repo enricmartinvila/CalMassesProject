@@ -96,6 +96,11 @@
       "permanent": true
     },
     {
+      "source": "/en/reservar",
+      "destination": "/en/book",
+      "permanent": true
+    },
+    {
       "source": "/favicon.ico",
       "destination": "/favicon-32.png",
       "permanent": true

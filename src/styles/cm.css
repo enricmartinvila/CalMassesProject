@@ -250,3 +250,5 @@ a:hover > .cm-more .cm-ic, .cm-more:hover .cm-ic { transform: translateX(4px); }
 /* cards that are links */
 .cm-links .cm-card { padding: 0; }
 .cm-links a { display: block; padding: 26px; text-decoration: none; height: 100%; }
+
+.cm-prose > p > a { color: #4d5a2a; text-decoration: underline; text-underline-offset: 3px; }

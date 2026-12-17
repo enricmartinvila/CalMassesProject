@@ -13,17 +13,17 @@ export const landingsCa: LandingsBundle = {
     routeKey: "landingBages",
     status: "published",
     seo: {
-      title: "Casa rural al Bages, entre vinyes | Cal Masses",
+      title: "Casa rural per a dos entre vinyes, Bages | Cal Masses",
       description:
-        `${R}. Casa rural sencera per a dos en una finca amb vinya i bosc a Sant Salvador de Guardiola, a 20 min de Manresa i a prop de Montserrat.`,
-      h1: "Casa rural al Bages, entre camp i vinyes",
+        `${R}. Casa rural per a dos en una finca amb vinya del Bages, a 20 min de Manresa i a prop de Montserrat.`,
+      h1: "Casa rural per a dos al Bages, entre vinyes",
     },
     breadcrumb: [
       { label: "Inici", route: "home" },
       { label: "Casa rural al Bages" },
     ],
     hero: {
-      h1: "Casa rural al Bages, entre camp i vinyes",
+      h1: "Casa rural per a dos al Bages, entre vinyes",
       intro: [
         "Cal Masses és una casa rural per a dues persones a Sant Salvador de Guardiola, en ple Bages. Forma part d'una finca amb vinya pròpia, bosc i camps de conreu.",
         "Des d'aquí, Manresa queda a uns 20 minuts i Montserrat a poc més. Pots passar el dia recorrent la comarca i tornar a la tarda a un lloc tranquil, amb jacuzzi, pati privat i cuina per preparar-te el sopar.",
@@ -46,6 +46,7 @@ export const landingsCa: LandingsBundle = {
         paragraphs: [
           "És un espai petit, per a dos hostes, i es lloga sencer: no comparteixes cuina, bany ni pati amb ningú. Té dormitori, cuina equipada, bany amb jacuzzi, aire condicionat i calefacció.",
           "A la finca hi ha a més una piscina exterior d'aigua salada, compartida i oberta a l'estiu, bicicletes i aparcament gratuït. L'arribada és autònoma a partir de les 16:00.",
+          "Si veniu en parella, mireu l'[escapada romàntica amb jacuzzi](landingParaDos) o la [casa rural amb piscina al Bages](landingPiscina).",
         ],
         showFeatureGrid: true,
       },
@@ -100,7 +101,7 @@ export const landingsCa: LandingsBundle = {
     seo: {
       title: "Casa rural a 20 min de Manresa, per a dos | Cal Masses",
       description:
-        `Casa rural per a dos a 11 km de Manresa, en una finca amb vinya. Jacuzzi, pati privat, piscina a l'estiu i pàrquing gratuït. ${R}.`,
+        `Casa rural per a dos a 11 km de Manresa, en una finca amb vinya. Jacuzzi, pati privat, piscina a l'estiu i pàrquing. ${R}.`,
       h1: "Casa rural a prop de Manresa",
     },
     breadcrumb: [
@@ -139,6 +140,7 @@ export const landingsCa: LandingsBundle = {
         paragraphs: [
           "Cal Masses es lloga sencer i està pensat per a dos hostes: dormitori, cuina equipada, bany amb jacuzzi i pati privat. Hi ha aire condicionat i calefacció, i a l'estiu piscina exterior d'aigua salada compartida.",
           "L'arribada és autònoma a partir de les 16:00, així que pots passar per Manresa a fer la compra i arribar a l'hora que et vagi bé.",
+          "També podeu veure la [casa rural per a dos al Bages](landingBages) i l'[enoturisme al Pla de Bages](landingEnoturismo).",
         ],
         showFeatureGrid: true,
       },
@@ -191,9 +193,9 @@ export const landingsCa: LandingsBundle = {
     routeKey: "landingMontserrat",
     status: "published",
     seo: {
-      title: "Casa rural a 25 min de Montserrat | Cal Masses",
+      title: "Allotjament rural a 25 min de Montserrat | Cal Masses",
       description:
-        `Dorm a 25 min de Montserrat en una finca amb vinya del Bages. Allotjament per a dos amb jacuzzi, pati privat, piscina a l'estiu i pàrquing. ${R}.`,
+        `Dorm a 25 min de Montserrat, en una finca amb vinya del Bages. Per a dos, amb jacuzzi, pati privat i piscina a l'estiu. ${R}.`,
       h1: "Allotjament a prop de Montserrat per a una escapada tranquil·la",
     },
     breadcrumb: [
@@ -259,6 +261,7 @@ export const landingsCa: LandingsBundle = {
         paragraphs: [
           "Cal Masses es lloga sencer per a dos hostes: dormitori, cuina equipada, bany amb jacuzzi i pati privat, amb aire condicionat i calefacció.",
           "A l'estiu hi ha una piscina exterior d'aigua salada a la finca, compartida. L'aparcament és gratuït.",
+          "Si veniu en parella, mireu l'[escapada per a dos amb jacuzzi](landingParaDos) i l'[escapada romàntica des de Barcelona](landingBarcelona).",
         ],
         showFeatureGrid: true,
       },
@@ -290,7 +293,7 @@ export const landingsCa: LandingsBundle = {
     seo: {
       title: "Escapada romàntica amb jacuzzi al Bages | Cal Masses",
       description:
-        `Allotjament només per a dos, amb jacuzzi i pati privat, entre vinyes i bosc al Bages. Escapada en parella a 1 h de Barcelona. ${R}.`,
+        `Allotjament només per a dos, amb jacuzzi i pati privat, entre vinyes del Bages. Escapada en parella a 1 h de Barcelona. ${R}.`,
       h1: "Una escapada per a dos amb jacuzzi al Bages",
     },
     breadcrumb: [
@@ -323,6 +326,7 @@ export const landingsCa: LandingsBundle = {
         paragraphs: [
           "El jacuzzi és al bany de l'allotjament i és només per a vosaltres. Com que és interior, es pot fer servir tot l'any: a l'hivern, després d'un dia a Montserrat, o a l'estiu, a última hora.",
           "A l'estiu la finca té a més una piscina exterior d'aigua salada. És compartida i no té horari fix.",
+          "Més detalls a la [casa rural amb jacuzzi i piscina](landingPiscina) i a l'[escapada des de Barcelona](landingBarcelona).",
         ],
         image: siteConfig.images.jacuzzi,
       },
@@ -393,10 +397,10 @@ export const landingsCa: LandingsBundle = {
     routeKey: "landingPiscina",
     status: "published",
     seo: {
-      title: "Casa rural amb piscina al Bages | Cal Masses",
+      title: "Casa rural amb jacuzzi i piscina al Bages | Cal Masses",
       description:
-        `Piscina exterior d'aigua salada (compartida, a l'estiu) en una finca amb vinya del Bages. Allotjament per a dos amb jacuzzi i pati privat. ${R}.`,
-      h1: "Casa rural amb piscina al Bages",
+        `Casa rural per a dos amb jacuzzi i piscina d'aigua salada (compartida, a l'estiu) en una finca amb vinya del Bages. ${R}.`,
+      h1: "Casa rural amb jacuzzi i piscina al Bages",
     },
     breadcrumb: [
       { label: "Inici", route: "home" },
@@ -404,7 +408,7 @@ export const landingsCa: LandingsBundle = {
       { label: "Amb piscina" },
     ],
     hero: {
-      h1: "Casa rural amb piscina al Bages",
+      h1: "Casa rural amb jacuzzi i piscina al Bages",
       intro: [
         "Cal Masses és una casa rural per a dues persones a Sant Salvador de Guardiola, en una finca amb vinya i bosc. A l'estiu, la finca té una piscina exterior d'aigua salada.",
         "És una manera de passar la calor de la Catalunya interior: excursió al matí i tarda a l'aigua, sense agafar el cotxe.",
@@ -432,6 +436,7 @@ export const landingsCa: LandingsBundle = {
         paragraphs: [
           "La piscina només obre a l'estiu. La resta de l'any, l'allotjament té un jacuzzi interior al bany, d'ús exclusiu per als hostes, que funciona en qualsevol estació.",
           "Si el que busques és aigua a l'hivern o a la primavera, el jacuzzi és el que tindràs. Més avall tens una comparació de les dues opcions mes a mes.",
+          "Per venir en parella, mireu l'[escapada romàntica amb jacuzzi](landingParaDos) i la [casa rural entre vinyes al Bages](landingBages).",
         ],
         image: siteConfig.images.vineyard,
       },
@@ -466,17 +471,17 @@ export const landingsCa: LandingsBundle = {
     routeKey: "landingBarcelona",
     status: "published",
     seo: {
-      title: "Escapada rural a 1 h de Barcelona, entre vinyes | Cal Masses",
+      title: "Escapada rural romàntica a 1 h de Barcelona | Cal Masses",
       description:
-        `A 1 h 10 min de Barcelona: allotjament rural per a dos amb jacuzzi en una finca amb vinya del Bages, a prop de Montserrat. ${R}.`,
-      h1: "Una escapada rural a prop de Barcelona",
+        `Escapada romàntica a 1 h 10 min de Barcelona: casa rural per a dos amb jacuzzi en una finca amb vinya del Bages. ${R}.`,
+      h1: "Una escapada romàntica a prop de Barcelona, amb jacuzzi",
     },
     breadcrumb: [
       { label: "Inici", route: "home" },
       { label: "Escapada rural a prop de Barcelona" },
     ],
     hero: {
-      h1: "Una escapada rural a prop de Barcelona",
+      h1: "Una escapada romàntica a prop de Barcelona, amb jacuzzi",
       intro: [
         "Cal Masses és a uns 65 km de Barcelona, al voltant d'1 h 10 min en cotxe, a Sant Salvador de Guardiola, al Bages.",
         "És un allotjament rural per a dues persones en una finca amb vinya i bosc, amb jacuzzi i pati privat. És a prop de Montserrat i de Manresa, així que funciona bé per a un cap de setmana sense passar mig viatge a la carretera.",
@@ -523,6 +528,7 @@ export const landingsCa: LandingsBundle = {
         paragraphs: [
           "Cal Masses és un allotjament petit que es lloga sencer: dormitori, cuina, bany amb jacuzzi i pati, amb aire condicionat i calefacció. A l'estiu hi ha una piscina exterior d'aigua salada a la finca, compartida.",
           "No és una casa rural per a grups. Si veniu més de dues persones, no és el lloc adequat.",
+          "Mireu l'[escapada per a dos amb jacuzzi](landingParaDos) o l'[allotjament a prop de Montserrat](landingMontserrat).",
         ],
         showFeatureGrid: true,
       },
@@ -555,7 +561,7 @@ export const landingsCa: LandingsBundle = {
     seo: {
       title: "Enoturisme Pla de Bages: dorm entre vinyes | Cal Masses",
       description:
-        `Cellers de la DO Pla de Bages, raïm picapoll i tines de pedra seca, des d'una finca amb vinya i vi propi (SISU). Allotjament per a dos. ${R}.`,
+        `Cellers de la DO Pla de Bages i tines de pedra seca, des d'una finca amb vinya i vi propi. Per a dos. ${R}.`,
       h1: "Enoturisme al Pla de Bages des d'una finca amb vinya",
     },
     breadcrumb: [
@@ -615,6 +621,7 @@ export const landingsCa: LandingsBundle = {
         h2: "Després d'un dia de cellers",
         paragraphs: [
           "En tornar, l'allotjament és només per a vosaltres: cuina equipada per sopar a casa, pati privat i bany amb jacuzzi. Com que és al centre del Pla de Bages, els trajectes des dels cellers són curts.",
+          "Podeu completar l'estada amb la [casa rural per a dos al Bages](landingBages) o una sortida a [Manresa des de Cal Masses](landingManresa).",
         ],
       },
     ],

@@ -34,7 +34,7 @@ export const contentCa: ContentBundle = {
     },
     cookie: {
       message:
-        "Fem servir cookies necessàries i, si les acceptes, cookies d'analítica i mapes de tercers.",
+        "Fem servir cookies necessàries i, si les acceptes, mapes de tercers.",
       accept: "Acceptar",
       reject: "Rebutjar",
       settings: "Cookies",
@@ -144,7 +144,7 @@ export const contentCa: ContentBundle = {
       title:
         "Casa rural per a dos amb jacuzzi · Bages | Cal Masses",
       description:
-        `${R}. Allotjament sencer per a dos en una finca amb vinya a Sant Salvador de Guardiola, a 25 min de Montserrat. Jacuzzi, piscina i pàrquing.`,
+        `${R}. Allotjament per a dos en una finca amb vinya del Bages, a 25 min de Montserrat. Jacuzzi, piscina i pàrquing.`,
       h1: "Una escapada per a dos entre vinyes i natura al Bages",
     },
     hero: {
@@ -240,7 +240,7 @@ export const contentCa: ContentBundle = {
     seo: {
       title: "Allotjament per a dos: jacuzzi, cuina i piscina | Cal Masses",
       description:
-        "Allotjament sencer per a dos a Sant Salvador de Guardiola: dormitori, bany, cuina, jacuzzi, aire condicionat i piscina compartida a l'estiu. Mira fotos i detalls.",
+        "Allotjament sencer per a dos a Sant Salvador de Guardiola: dormitori, cuina, jacuzzi, aire condicionat i piscina compartida a l'estiu. Mira les fotos.",
       h1: "L'allotjament",
     },
     hero: {

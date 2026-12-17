@@ -7,7 +7,7 @@ export type LegalSection = { h: string; p: string[] };
  * Legal texts. Holder identity (name, tax ID, tourism registration) is injected
  * by LegalPage from siteConfig so it is filled in one place.
  * Describes what the site actually does: no forms, no accounts; contact by
- * email/phone/WhatsApp; Vercel Analytics and Google Maps only after consent.
+ * email/phone/WhatsApp; cookieless Vercel Analytics; Google Maps only after consent.
  */
 export const legalBodies: Record<Lang, Record<LegalKind, LegalSection[]>> = {
   es: {
@@ -55,13 +55,13 @@ export const legalBodies: Record<Lang, Record<LegalKind, LegalSection[]>> = {
         h: "Qué datos tratamos",
         p: [
           "Esta web no tiene formularios ni cuentas de usuario. Solo tratamos los datos que nos envías voluntariamente al escribirnos por correo electrónico, teléfono o WhatsApp (nombre, contacto y lo que nos cuentes), y los necesarios para gestionar tu estancia si reservas.",
-          "Si aceptas las cookies de analítica, se recogen estadísticas de visita agregadas y anónimas mediante Vercel Analytics.",
+          "Recogemos estadísticas de visita agregadas y anónimas, incluidos los clics en los enlaces de contacto y reserva, mediante Vercel Analytics, que no usa cookies.",
         ],
       },
       {
         h: "Para qué y con qué base",
         p: [
-          "Usamos tus datos para responder a tus consultas y gestionar la estancia (ejecución de un contrato o medidas precontractuales) y, en el caso de la analítica, sobre la base de tu consentimiento, que puedes retirar en cualquier momento.",
+          "Usamos tus datos para responder a tus consultas y gestionar la estancia (ejecución de un contrato o medidas precontractuales) y, en el caso de la analítica, sobre la base de nuestro interés legítimo en saber cómo se usa la web.",
         ],
       },
       {
@@ -89,7 +89,7 @@ export const legalBodies: Record<Lang, Record<LegalKind, LegalSection[]>> = {
         h: "Qué usamos",
         p: [
           "Necesarias: guardamos tu elección sobre cookies en el almacenamiento local del navegador (clave «calmasses-cookie-consent») para no volver a preguntarte. No requiere consentimiento.",
-          "Analítica (solo si aceptas): Vercel Analytics, para conocer de forma agregada cuántas personas visitan cada página.",
+          "Analítica sin cookies: Vercel Analytics, para conocer de forma agregada cuántas personas visitan cada página. No guarda nada en tu dispositivo.",
           "Terceros (solo si aceptas): el mapa de Google Maps de la página de contacto, que puede instalar cookies de Google.",
         ],
       },
@@ -146,13 +146,13 @@ export const legalBodies: Record<Lang, Record<LegalKind, LegalSection[]>> = {
         h: "Quines dades tractem",
         p: [
           "Aquest web no té formularis ni comptes d'usuari. Només tractem les dades que ens envies voluntàriament quan ens escrius per correu electrònic, telèfon o WhatsApp (nom, contacte i el que ens expliquis), i les necessàries per gestionar la teva estada si reserves.",
-          "Si acceptes les galetes d'analítica, es recullen estadístiques de visita agregades i anònimes mitjançant Vercel Analytics.",
+          "Recollim estadístiques de visita agregades i anònimes, inclosos els clics als enllaços de contacte i reserva, mitjançant Vercel Analytics, que no fa servir galetes.",
         ],
       },
       {
         h: "Per a què i amb quina base",
         p: [
-          "Fem servir les teves dades per respondre les teves consultes i gestionar l'estada (execució d'un contracte o mesures precontractuals) i, en el cas de l'analítica, sobre la base del teu consentiment, que pots retirar en qualsevol moment.",
+          "Fem servir les teves dades per respondre les teves consultes i gestionar l'estada (execució d'un contracte o mesures precontractuals) i, en el cas de l'analítica, sobre la base del nostre interès legítim a saber com es fa servir el web.",
         ],
       },
       {
@@ -180,7 +180,7 @@ export const legalBodies: Record<Lang, Record<LegalKind, LegalSection[]>> = {
         h: "Què fem servir",
         p: [
           "Necessàries: desem la teva elecció sobre galetes a l'emmagatzematge local del navegador (clau «calmasses-cookie-consent») per no tornar-te a preguntar. No requereix consentiment.",
-          "Analítica (només si acceptes): Vercel Analytics, per saber de manera agregada quantes persones visiten cada pàgina.",
+          "Analítica sense galetes: Vercel Analytics, per saber de manera agregada quantes persones visiten cada pàgina. No desa res al teu dispositiu.",
           "Tercers (només si acceptes): el mapa de Google Maps de la pàgina de contacte, que pot instal·lar galetes de Google.",
         ],
       },
@@ -237,13 +237,13 @@ export const legalBodies: Record<Lang, Record<LegalKind, LegalSection[]>> = {
         h: "What data we process",
         p: [
           "This website has no forms or user accounts. We only process the data you choose to send us by email, phone or WhatsApp (name, contact details and whatever you tell us), and the data needed to manage your stay if you book.",
-          "If you accept analytics cookies, aggregated and anonymous visit statistics are collected with Vercel Analytics.",
+          "We collect aggregated and anonymous visit statistics, including clicks on contact and booking links, with Vercel Analytics, which uses no cookies.",
         ],
       },
       {
         h: "Purpose and legal basis",
         p: [
-          "We use your data to answer your enquiries and manage your stay (performance of a contract or pre-contractual steps) and, for analytics, on the basis of your consent, which you can withdraw at any time.",
+          "We use your data to answer your enquiries and manage your stay (performance of a contract or pre-contractual steps) and, for analytics, on the basis of our legitimate interest in knowing how the website is used.",
         ],
       },
       {
@@ -271,7 +271,7 @@ export const legalBodies: Record<Lang, Record<LegalKind, LegalSection[]>> = {
         h: "What we use",
         p: [
           "Necessary: we store your cookie choice in the browser's local storage (key “calmasses-cookie-consent”) so we don't ask again. No consent required.",
-          "Analytics (only if you accept): Vercel Analytics, to see in aggregate how many people visit each page.",
+          "Cookieless analytics: Vercel Analytics, to see in aggregate how many people visit each page. It stores nothing on your device.",
           "Third parties (only if you accept): the Google Maps map on the contact page, which may set Google cookies.",
         ],
       },

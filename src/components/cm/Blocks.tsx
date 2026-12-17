@@ -188,11 +188,26 @@ export function Head({ eyebrow, h2, intro }: { eyebrow?: string; h2?: string; in
   );
 }
 
+/** Turns "[text](routeKey)" inside copy into an internal link. */
+function withLinks(text: string, path: (key: RouteKey) => string) {
+  return text.split(/(\[[^\]]+\]\(\w+\))/).map((part, i) => {
+    const m = part.match(/^\[([^\]]+)\]\((\w+)\)$/);
+    return m ? (
+      <Link key={i} to={path(m[2] as RouteKey)}>
+        {m[1]}
+      </Link>
+    ) : (
+      part
+    );
+  });
+}
+
 export function Prose({ items, children }: { items?: string[]; children?: React.ReactNode }) {
+  const { path } = useLang();
   return (
     <div className="cm-prose">
       {(items ?? []).filter((p) => !p.startsWith("TODO_")).map((p, i) => (
-        <p key={i}>{p}</p>
+        <p key={i}>{withLinks(p, path)}</p>
       ))}
       {children}
     </div>
